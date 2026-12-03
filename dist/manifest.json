@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-02T16:50:47.535030+00:00",
+  "generated_at": "2026-12-03T21:01:20.255978+00:00",
   "counts": {
-    "ipv4": 3874,
-    "domains": 109486
+    "ipv4": 3875,
+    "domains": 109389
   },
   "sources": {
     "ipv4": {
       "url": "https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt",
-      "sha256": "6a30e4cf6f615e2f26b3909a5bf0651be69e2a375283497aa885b07ab6e00615"
+      "sha256": "bba17f4e380b50cddb8d8254fa12932063bb16e27623ac29842a80588d7b02a7"
     },
     "domains": {
       "url": "https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/accelerated-domains.china.conf",
-      "sha256": "614aa9da0bc26c4d956778ffc0657ac21cfde87f869d5c2430d660d5dd1dbb59"
+      "sha256": "04e4ca36cd3c840f4552270483ff5c1894de55719d0ff7cf6fa5724e1adf0f6f"
     }
   },
   "domain_dns_address": null,
