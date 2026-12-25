@@ -305,7 +305,6 @@
 :if ([:len [/ip/dns/static/find where name="027zikao.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 027zikao.com" }
 :if ([:len [/ip/dns/static/find where name="027zpw.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 027zpw.com" }
 :if ([:len [/ip/dns/static/find where name="028-xhxgt.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 028-xhxgt.com" }
-:if ([:len [/ip/dns/static/find where name="0289kh1448.xin" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 0289kh1448.xin" }
 :if ([:len [/ip/dns/static/find where name="028csc.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 028csc.com" }
 :if ([:len [/ip/dns/static/find where name="028desite.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 028desite.com" }
 :if ([:len [/ip/dns/static/find where name="028f.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 028f.com" }
@@ -908,7 +907,6 @@
 :if ([:len [/ip/dns/static/find where name="0leb5s268.xin" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 0leb5s268.xin" }
 :if ([:len [/ip/dns/static/find where name="0lircg1235.xin" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 0lircg1235.xin" }
 :if ([:len [/ip/dns/static/find where name="0m7eaq04292.xin" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 0m7eaq04292.xin" }
-:if ([:len [/ip/dns/static/find where name="0mbvyf1437.xin" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 0mbvyf1437.xin" }
 :if ([:len [/ip/dns/static/find where name="0me14c18373.xin" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 0me14c18373.xin" }
 :if ([:len [/ip/dns/static/find where name="0mfqi124198.xin" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 0mfqi124198.xin" }
 :if ([:len [/ip/dns/static/find where name="0mk9ht2449.xin" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 0mk9ht2449.xin" }
@@ -3897,7 +3895,6 @@
 :if ([:len [/ip/dns/static/find where name="3dmgame.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 3dmgame.net" }
 :if ([:len [/ip/dns/static/find where name="3dmjiasu.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 3dmjiasu.com" }
 :if ([:len [/ip/dns/static/find where name="3dmomoda.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 3dmomoda.com" }
-:if ([:len [/ip/dns/static/find where name="3dmxku.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 3dmxku.com" }
 :if ([:len [/ip/dns/static/find where name="3doe.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 3doe.com" }
 :if ([:len [/ip/dns/static/find where name="3dsjw.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 3dsjw.com" }
 :if ([:len [/ip/dns/static/find where name="3dsnail.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 3dsnail.com" }
@@ -4271,7 +4268,6 @@
 :if ([:len [/ip/dns/static/find where name="45inst.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 45inst.com" }
 :if ([:len [/ip/dns/static/find where name="45io.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 45io.com" }
 :if ([:len [/ip/dns/static/find where name="45it.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 45it.com" }
-:if ([:len [/ip/dns/static/find where name="45ns.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 45ns.com" }
 :if ([:len [/ip/dns/static/find where name="45r.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 45r.com" }
 :if ([:len [/ip/dns/static/find where name="45te.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 45te.com" }
 :if ([:len [/ip/dns/static/find where name="45win.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 45win.com" }
@@ -4904,7 +4900,6 @@
 :if ([:len [/ip/dns/static/find where name="51quzhe.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 51quzhe.com" }
 :if ([:len [/ip/dns/static/find where name="51race.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 51race.com" }
 :if ([:len [/ip/dns/static/find where name="51rc.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 51rc.com" }
-:if ([:len [/ip/dns/static/find where name="51read.site" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 51read.site" }
 :if ([:len [/ip/dns/static/find where name="51recovery.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 51recovery.com" }
 :if ([:len [/ip/dns/static/find where name="51rencai.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 51rencai.com" }
 :if ([:len [/ip/dns/static/find where name="51render.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 51render.com" }
@@ -6615,7 +6610,6 @@
 :if ([:len [/ip/dns/static/find where name="7172737.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 7172737.com" }
 :if ([:len [/ip/dns/static/find where name="7176.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 7176.com" }
 :if ([:len [/ip/dns/static/find where name="717c.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 717c.com" }
-:if ([:len [/ip/dns/static/find where name="717down.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 717down.com" }
 :if ([:len [/ip/dns/static/find where name="71908.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 71908.com" }
 :if ([:len [/ip/dns/static/find where name="7192.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 7192.com" }
 :if ([:len [/ip/dns/static/find where name="719400.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 719400.com" }
@@ -7047,7 +7041,6 @@
 :if ([:len [/ip/dns/static/find where name="7yylucky.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 7yylucky.com" }
 :if ([:len [/ip/dns/static/find where name="7yz.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 7yz.com" }
 :if ([:len [/ip/dns/static/find where name="7yzone.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 7yzone.com" }
-:if ([:len [/ip/dns/static/find where name="7z4bz6e2cp.world" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 7z4bz6e2cp.world" }
 :if ([:len [/ip/dns/static/find where name="7zhan.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 7zhan.com" }
 :if ([:len [/ip/dns/static/find where name="7zkj.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 7zkj.com" }
 :if ([:len [/ip/dns/static/find where name="7zm.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 7zm.com" }
@@ -7250,7 +7243,6 @@
 :if ([:len [/ip/dns/static/find where name="848.tv" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 848.tv" }
 :if ([:len [/ip/dns/static/find where name="849558.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 849558.com" }
 :if ([:len [/ip/dns/static/find where name="84ke.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 84ke.com" }
-:if ([:len [/ip/dns/static/find where name="84ktv.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 84ktv.com" }
 :if ([:len [/ip/dns/static/find where name="84ny.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 84ny.com" }
 :if ([:len [/ip/dns/static/find where name="850718.xyz" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 850718.xyz" }
 :if ([:len [/ip/dns/static/find where name="85229666.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 85229666.com" }
@@ -7994,6 +7986,7 @@
 :if ([:len [/ip/dns/static/find where name="95021.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 95021.com" }
 :if ([:len [/ip/dns/static/find where name="95081.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 95081.com" }
 :if ([:len [/ip/dns/static/find where name="950901.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 950901.com" }
+:if ([:len [/ip/dns/static/find where name="950k835945.cc" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 950k835945.cc" }
 :if ([:len [/ip/dns/static/find where name="95105105.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 95105105.com" }
 :if ([:len [/ip/dns/static/find where name="95105369.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 95105369.com" }
 :if ([:len [/ip/dns/static/find where name="95105555.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: 95105555.com" }
@@ -8558,8 +8551,6 @@
 :if ([:len [/ip/dns/static/find where name="a5j.cc" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: a5j.cc" }
 :if ([:len [/ip/dns/static/find where name="a5lt.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: a5lt.com" }
 :if ([:len [/ip/dns/static/find where name="a5xiazai.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: a5xiazai.com" }
-:if ([:len [/ip/dns/static/find where name="a6api.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: a6api.com" }
-:if ([:len [/ip/dns/static/find where name="a6api.vip" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: a6api.vip" }
 :if ([:len [/ip/dns/static/find where name="a6h8.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: a6h8.com" }
 :if ([:len [/ip/dns/static/find where name="a700in.ren" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: a700in.ren" }
 :if ([:len [/ip/dns/static/find where name="a766.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: a766.com" }
@@ -9597,7 +9588,6 @@
 :if ([:len [/ip/dns/static/find where name="aier0771.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: aier0771.com" }
 :if ([:len [/ip/dns/static/find where name="aier0775.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: aier0775.com" }
 :if ([:len [/ip/dns/static/find where name="aierchina.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: aierchina.com" }
-:if ([:len [/ip/dns/static/find where name="aierfano.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: aierfano.com" }
 :if ([:len [/ip/dns/static/find where name="aierhb.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: aierhb.com" }
 :if ([:len [/ip/dns/static/find where name="aierhs.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: aierhs.com" }
 :if ([:len [/ip/dns/static/find where name="aierlz.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: aierlz.com" }
@@ -9808,7 +9798,6 @@
 :if ([:len [/ip/dns/static/find where name="aiqianxq.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: aiqianxq.com" }
 :if ([:len [/ip/dns/static/find where name="aiqibaba.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: aiqibaba.com" }
 :if ([:len [/ip/dns/static/find where name="aiqicha.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: aiqicha.com" }
-:if ([:len [/ip/dns/static/find where name="aiqiche.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: aiqiche.com" }
 :if ([:len [/ip/dns/static/find where name="aiqin.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: aiqin.com" }
 :if ([:len [/ip/dns/static/find where name="aiqisoft.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: aiqisoft.com" }
 :if ([:len [/ip/dns/static/find where name="aiqiye.cc" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: aiqiye.cc" }
@@ -10887,7 +10876,6 @@
 :if ([:len [/ip/dns/static/find where name="annhe.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: annhe.net" }
 :if ([:len [/ip/dns/static/find where name="anniekids.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: anniekids.net" }
 :if ([:len [/ip/dns/static/find where name="annil.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: annil.com" }
-:if ([:len [/ip/dns/static/find where name="annoron.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: annoron.com" }
 :if ([:len [/ip/dns/static/find where name="annto.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: annto.com" }
 :if ([:len [/ip/dns/static/find where name="annuoxun.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: annuoxun.com" }
 :if ([:len [/ip/dns/static/find where name="anoah.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: anoah.com" }
@@ -11044,7 +11032,6 @@
 :if ([:len [/ip/dns/static/find where name="anyelse.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: anyelse.com" }
 :if ([:len [/ip/dns/static/find where name="anyew.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: anyew.com" }
 :if ([:len [/ip/dns/static/find where name="anyforprint.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: anyforprint.com" }
-:if ([:len [/ip/dns/static/find where name="anyforweb.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: anyforweb.com" }
 :if ([:len [/ip/dns/static/find where name="anygame.info" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: anygame.info" }
 :if ([:len [/ip/dns/static/find where name="anyihua.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: anyihua.com" }
 :if ([:len [/ip/dns/static/find where name="anyimai.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: anyimai.com" }
@@ -11838,7 +11825,6 @@
 :if ([:len [/ip/dns/static/find where name="ataokeji.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ataokeji.com" }
 :if ([:len [/ip/dns/static/find where name="atatech.org" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: atatech.org" }
 :if ([:len [/ip/dns/static/find where name="atats.shop" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: atats.shop" }
-:if ([:len [/ip/dns/static/find where name="atbug.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: atbug.com" }
 :if ([:len [/ip/dns/static/find where name="atc-sh.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: atc-sh.com" }
 :if ([:len [/ip/dns/static/find where name="atcc360.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: atcc360.com" }
 :if ([:len [/ip/dns/static/find where name="atchip.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: atchip.com" }
@@ -13330,7 +13316,6 @@
 :if ([:len [/ip/dns/static/find where name="bbaod.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: bbaod.com" }
 :if ([:len [/ip/dns/static/find where name="bbaqw.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: bbaqw.com" }
 :if ([:len [/ip/dns/static/find where name="bbb1415.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: bbb1415.com" }
-:if ([:len [/ip/dns/static/find where name="bbbaaa.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: bbbaaa.com" }
 :if ([:len [/ip/dns/static/find where name="bbbao.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: bbbao.com" }
 :if ([:len [/ip/dns/static/find where name="bbbtgo.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: bbbtgo.com" }
 :if ([:len [/ip/dns/static/find where name="bbcagroup.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: bbcagroup.com" }
@@ -15403,7 +15388,6 @@
 :if ([:len [/ip/dns/static/find where name="blackbirdsport.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: blackbirdsport.com" }
 :if ([:len [/ip/dns/static/find where name="blackdir.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: blackdir.com" }
 :if ([:len [/ip/dns/static/find where name="blackdragon.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: blackdragon.com" }
-:if ([:len [/ip/dns/static/find where name="blackeep.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: blackeep.com" }
 :if ([:len [/ip/dns/static/find where name="blackh4t.org" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: blackh4t.org" }
 :if ([:len [/ip/dns/static/find where name="blackint3.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: blackint3.com" }
 :if ([:len [/ip/dns/static/find where name="blackluxury.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: blackluxury.com" }
@@ -16256,7 +16240,6 @@
 :if ([:len [/ip/dns/static/find where name="btclass.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: btclass.net" }
 :if ([:len [/ip/dns/static/find where name="btcqingbao.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: btcqingbao.com" }
 :if ([:len [/ip/dns/static/find where name="btcside.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: btcside.com" }
-:if ([:len [/ip/dns/static/find where name="btcwatch.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: btcwatch.com" }
 :if ([:len [/ip/dns/static/find where name="btcxue.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: btcxue.com" }
 :if ([:len [/ip/dns/static/find where name="btd56.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: btd56.com" }
 :if ([:len [/ip/dns/static/find where name="btdair.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: btdair.com" }
@@ -16853,7 +16836,6 @@
 :if ([:len [/ip/dns/static/find where name="c4006.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: c4006.com" }
 :if ([:len [/ip/dns/static/find where name="c4008.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: c4008.com" }
 :if ([:len [/ip/dns/static/find where name="c437dfd45f96b488.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: c437dfd45f96b488.com" }
-:if ([:len [/ip/dns/static/find where name="c4752e8a51.vip" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: c4752e8a51.vip" }
 :if ([:len [/ip/dns/static/find where name="c4d.live" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: c4d.live" }
 :if ([:len [/ip/dns/static/find where name="c4datc.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: c4datc.com" }
 :if ([:len [/ip/dns/static/find where name="c4dcn.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: c4dcn.com" }
@@ -17219,7 +17201,6 @@
 :if ([:len [/ip/dns/static/find where name="cankao100.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: cankao100.com" }
 :if ([:len [/ip/dns/static/find where name="cankaoshouce.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: cankaoshouce.com" }
 :if ([:len [/ip/dns/static/find where name="cankaoxiaoxi.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: cankaoxiaoxi.com" }
-:if ([:len [/ip/dns/static/find where name="cankaoxx.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: cankaoxx.com" }
 :if ([:len [/ip/dns/static/find where name="canlanjy.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: canlanjy.com" }
 :if ([:len [/ip/dns/static/find where name="canonpumps.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: canonpumps.com" }
 :if ([:len [/ip/dns/static/find where name="canpoint.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: canpoint.net" }
@@ -18714,7 +18695,6 @@
 :if ([:len [/ip/dns/static/find where name="cgufo.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: cgufo.com" }
 :if ([:len [/ip/dns/static/find where name="cguiw.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: cguiw.com" }
 :if ([:len [/ip/dns/static/find where name="cgutech.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: cgutech.com" }
-:if ([:len [/ip/dns/static/find where name="cgvoo.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: cgvoo.com" }
 :if ([:len [/ip/dns/static/find where name="cgwang.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: cgwang.com" }
 :if ([:len [/ip/dns/static/find where name="cgwenjian.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: cgwenjian.com" }
 :if ([:len [/ip/dns/static/find where name="cgwic.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: cgwic.com" }
@@ -20572,7 +20552,6 @@
 :if ([:len [/ip/dns/static/find where name="chinese-no1.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: chinese-no1.com" }
 :if ([:len [/ip/dns/static/find where name="chinese315.org" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: chinese315.org" }
 :if ([:len [/ip/dns/static/find where name="chineseacc.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: chineseacc.com" }
-:if ([:len [/ip/dns/static/find where name="chineseafs.org" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: chineseafs.org" }
 :if ([:len [/ip/dns/static/find where name="chineseall.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: chineseall.com" }
 :if ([:len [/ip/dns/static/find where name="chinesechip.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: chinesechip.com" }
 :if ([:len [/ip/dns/static/find where name="chinesecio.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: chinesecio.com" }
@@ -20680,7 +20659,6 @@
 :if ([:len [/ip/dns/static/find where name="chn-das.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: chn-das.com" }
 :if ([:len [/ip/dns/static/find where name="chn0769.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: chn0769.com" }
 :if ([:len [/ip/dns/static/find where name="chn112.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: chn112.com" }
-:if ([:len [/ip/dns/static/find where name="chnart.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: chnart.com" }
 :if ([:len [/ip/dns/static/find where name="chnau99999.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: chnau99999.com" }
 :if ([:len [/ip/dns/static/find where name="chnboxing.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: chnboxing.com" }
 :if ([:len [/ip/dns/static/find where name="chnbsg.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: chnbsg.com" }
@@ -24636,7 +24614,6 @@
 :if ([:len [/ip/dns/static/find where name="ctfile.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ctfile.net" }
 :if ([:len [/ip/dns/static/find where name="ctfmall.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ctfmall.com" }
 :if ([:len [/ip/dns/static/find where name="ctfo.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ctfo.com" }
-:if ([:len [/ip/dns/static/find where name="ctftools.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ctftools.com" }
 :if ([:len [/ip/dns/static/find where name="ctfund.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ctfund.com" }
 :if ([:len [/ip/dns/static/find where name="ctgapp.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ctgapp.com" }
 :if ([:len [/ip/dns/static/find where name="ctgcdn.biz" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ctgcdn.biz" }
@@ -25388,7 +25365,6 @@
 :if ([:len [/ip/dns/static/find where name="dachkj.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: dachkj.com" }
 :if ([:len [/ip/dns/static/find where name="dachuanchina.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: dachuanchina.com" }
 :if ([:len [/ip/dns/static/find where name="dachuizichan.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: dachuizichan.com" }
-:if ([:len [/ip/dns/static/find where name="dachun.tv" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: dachun.tv" }
 :if ([:len [/ip/dns/static/find where name="dada114.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: dada114.net" }
 :if ([:len [/ip/dns/static/find where name="dada360.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: dada360.com" }
 :if ([:len [/ip/dns/static/find where name="dadaabc.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: dadaabc.com" }
@@ -26339,7 +26315,6 @@
 :if ([:len [/ip/dns/static/find where name="ddzui.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ddzui.com" }
 :if ([:len [/ip/dns/static/find where name="ddzuwu.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ddzuwu.com" }
 :if ([:len [/ip/dns/static/find where name="de-ele.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: de-ele.com" }
-:if ([:len [/ip/dns/static/find where name="de-moe.org" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: de-moe.org" }
 :if ([:len [/ip/dns/static/find where name="de-tencentclb.cloud" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: de-tencentclb.cloud" }
 :if ([:len [/ip/dns/static/find where name="de-tencentclb.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: de-tencentclb.com" }
 :if ([:len [/ip/dns/static/find where name="de-tencentclb.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: de-tencentclb.net" }
@@ -30410,7 +30385,6 @@
 :if ([:len [/ip/dns/static/find where name="emeok.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: emeok.com" }
 :if ([:len [/ip/dns/static/find where name="emepu.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: emepu.com" }
 :if ([:len [/ip/dns/static/find where name="emeratech.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: emeratech.com" }
-:if ([:len [/ip/dns/static/find where name="emergencyexit.xyz" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: emergencyexit.xyz" }
 :if ([:len [/ip/dns/static/find where name="emfuture.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: emfuture.com" }
 :if ([:len [/ip/dns/static/find where name="eminsheng.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: eminsheng.com" }
 :if ([:len [/ip/dns/static/find where name="emjianshen.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: emjianshen.com" }
@@ -32658,7 +32632,6 @@
 :if ([:len [/ip/dns/static/find where name="firsunbioscience.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: firsunbioscience.com" }
 :if ([:len [/ip/dns/static/find where name="firwinds.site" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: firwinds.site" }
 :if ([:len [/ip/dns/static/find where name="fiscan007.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: fiscan007.com" }
-:if ([:len [/ip/dns/static/find where name="fisdhu.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: fisdhu.com" }
 :if ([:len [/ip/dns/static/find where name="fish2bird.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: fish2bird.com" }
 :if ([:len [/ip/dns/static/find where name="fish3000.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: fish3000.com" }
 :if ([:len [/ip/dns/static/find where name="fishcn.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: fishcn.com" }
@@ -34157,7 +34130,6 @@
 :if ([:len [/ip/dns/static/find where name="fzjxr.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: fzjxr.com" }
 :if ([:len [/ip/dns/static/find where name="fzjxw.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: fzjxw.com" }
 :if ([:len [/ip/dns/static/find where name="fzkjg.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: fzkjg.com" }
-:if ([:len [/ip/dns/static/find where name="fzl7.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: fzl7.com" }
 :if ([:len [/ip/dns/static/find where name="fzlawyers.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: fzlawyers.net" }
 :if ([:len [/ip/dns/static/find where name="fzlft.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: fzlft.com" }
 :if ([:len [/ip/dns/static/find where name="fzlizhi.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: fzlizhi.net" }
@@ -35503,7 +35475,6 @@
 :if ([:len [/ip/dns/static/find where name="getpm.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: getpm.com" }
 :if ([:len [/ip/dns/static/find where name="getquicker.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: getquicker.net" }
 :if ([:len [/ip/dns/static/find where name="getrebuild.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: getrebuild.com" }
-:if ([:len [/ip/dns/static/find where name="getsurfboard.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: getsurfboard.com" }
 :if ([:len [/ip/dns/static/find where name="gettopacoustic.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: gettopacoustic.com" }
 :if ([:len [/ip/dns/static/find where name="getu.fun" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: getu.fun" }
 :if ([:len [/ip/dns/static/find where name="getui.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: getui.com" }
@@ -37805,7 +37776,6 @@
 :if ([:len [/ip/dns/static/find where name="guwenxuexi.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: guwenxuexi.com" }
 :if ([:len [/ip/dns/static/find where name="guwu121.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: guwu121.com" }
 :if ([:len [/ip/dns/static/find where name="guxiang.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: guxiang.com" }
-:if ([:len [/ip/dns/static/find where name="guxunw.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: guxunw.com" }
 :if ([:len [/ip/dns/static/find where name="guyizisha.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: guyizisha.com" }
 :if ([:len [/ip/dns/static/find where name="guyuehe.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: guyuehe.com" }
 :if ([:len [/ip/dns/static/find where name="guyuehome.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: guyuehome.com" }
@@ -40881,6 +40851,7 @@
 :if ([:len [/ip/dns/static/find where name="haoayi.xyz" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: haoayi.xyz" }
 :if ([:len [/ip/dns/static/find where name="haobangni.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: haobangni.com" }
 :if ([:len [/ip/dns/static/find where name="haobangscm.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: haobangscm.com" }
+:if ([:len [/ip/dns/static/find where name="haobird.site" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: haobird.site" }
 :if ([:len [/ip/dns/static/find where name="haobtc.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: haobtc.com" }
 :if ([:len [/ip/dns/static/find where name="haocai.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: haocai.com" }
 :if ([:len [/ip/dns/static/find where name="haocaiqi.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: haocaiqi.net" }
@@ -41538,7 +41509,6 @@
 :if ([:len [/ip/dns/static/find where name="hbrdt.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hbrdt.com" }
 :if ([:len [/ip/dns/static/find where name="hbrebond.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hbrebond.com" }
 :if ([:len [/ip/dns/static/find where name="hbriso.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hbriso.com" }
-:if ([:len [/ip/dns/static/find where name="hbrmhospital.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hbrmhospital.com" }
 :if ([:len [/ip/dns/static/find where name="hbrsks.co" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hbrsks.co" }
 :if ([:len [/ip/dns/static/find where name="hbrsks.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hbrsks.net" }
 :if ([:len [/ip/dns/static/find where name="hbrsksw.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hbrsksw.com" }
@@ -42431,7 +42401,6 @@
 :if ([:len [/ip/dns/static/find where name="heweather.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: heweather.net" }
 :if ([:len [/ip/dns/static/find where name="hewebgl.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hewebgl.com" }
 :if ([:len [/ip/dns/static/find where name="heweifurniture.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: heweifurniture.com" }
-:if ([:len [/ip/dns/static/find where name="hewukeji.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hewukeji.com" }
 :if ([:len [/ip/dns/static/find where name="hexaamc.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hexaamc.com" }
 :if ([:len [/ip/dns/static/find where name="hexagonsemi.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hexagonsemi.com" }
 :if ([:len [/ip/dns/static/find where name="hexchip.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hexchip.com" }
@@ -42849,7 +42818,6 @@
 :if ([:len [/ip/dns/static/find where name="hifi168.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hifi168.com" }
 :if ([:len [/ip/dns/static/find where name="hificat.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hificat.com" }
 :if ([:len [/ip/dns/static/find where name="hifidiy.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hifidiy.net" }
-:if ([:len [/ip/dns/static/find where name="hifime.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hifime.net" }
 :if ([:len [/ip/dns/static/find where name="hifiok.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hifiok.com" }
 :if ([:len [/ip/dns/static/find where name="hifishuo.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hifishuo.com" }
 :if ([:len [/ip/dns/static/find where name="hifiveai.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hifiveai.com" }
@@ -44247,7 +44215,6 @@
 :if ([:len [/ip/dns/static/find where name="hotdb.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hotdb.com" }
 :if ([:len [/ip/dns/static/find where name="hoteamsoft.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hoteamsoft.com" }
 :if ([:len [/ip/dns/static/find where name="hoteastday.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hoteastday.com" }
-:if ([:len [/ip/dns/static/find where name="hotelbaijin.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hotelbaijin.com" }
 :if ([:len [/ip/dns/static/find where name="hotelcis.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hotelcis.com" }
 :if ([:len [/ip/dns/static/find where name="hotelgg.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hotelgg.com" }
 :if ([:len [/ip/dns/static/find where name="hotelincn.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: hotelincn.com" }
@@ -44853,7 +44820,6 @@
 :if ([:len [/ip/dns/static/find where name="huacolor.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huacolor.com" }
 :if ([:len [/ip/dns/static/find where name="huada120.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huada120.com" }
 :if ([:len [/ip/dns/static/find where name="huadachem.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huadachem.com" }
-:if ([:len [/ip/dns/static/find where name="huadan.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huadan.com" }
 :if ([:len [/ip/dns/static/find where name="huadehyd.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huadehyd.com" }
 :if ([:len [/ip/dns/static/find where name="huaderack.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huaderack.com" }
 :if ([:len [/ip/dns/static/find where name="huadian360.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huadian360.com" }
@@ -45150,7 +45116,6 @@
 :if ([:len [/ip/dns/static/find where name="huaqiaobang.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huaqiaobang.com" }
 :if ([:len [/ip/dns/static/find where name="huaqidigital.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huaqidigital.com" }
 :if ([:len [/ip/dns/static/find where name="huaqin.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huaqin.com" }
-:if ([:len [/ip/dns/static/find where name="huaqinchi.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huaqinchi.com" }
 :if ([:len [/ip/dns/static/find where name="huaqingkeji.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huaqingkeji.net" }
 :if ([:len [/ip/dns/static/find where name="huaqingtax.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huaqingtax.com" }
 :if ([:len [/ip/dns/static/find where name="huaqiu.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huaqiu.com" }
@@ -45465,7 +45430,6 @@
 :if ([:len [/ip/dns/static/find where name="huichenglawyer.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huichenglawyer.com" }
 :if ([:len [/ip/dns/static/find where name="huichengy.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huichengy.com" }
 :if ([:len [/ip/dns/static/find where name="huichewang.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huichewang.com" }
-:if ([:len [/ip/dns/static/find where name="huichongduo.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huichongduo.com" }
 :if ([:len [/ip/dns/static/find where name="huichuangjialife.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huichuangjialife.com" }
 :if ([:len [/ip/dns/static/find where name="huichuangzhanlan.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huichuangzhanlan.com" }
 :if ([:len [/ip/dns/static/find where name="huida18.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: huida18.com" }
@@ -47061,7 +47025,6 @@
 :if ([:len [/ip/dns/static/find where name="iappsign.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: iappsign.com" }
 :if ([:len [/ip/dns/static/find where name="iappstoday.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: iappstoday.com" }
 :if ([:len [/ip/dns/static/find where name="iapptry.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: iapptry.com" }
-:if ([:len [/ip/dns/static/find where name="iars-wuhan.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: iars-wuhan.com" }
 :if ([:len [/ip/dns/static/find where name="iask-media.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: iask-media.com" }
 :if ([:len [/ip/dns/static/find where name="iask.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: iask.com" }
 :if ([:len [/ip/dns/static/find where name="iask.in" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: iask.in" }
@@ -48112,7 +48075,6 @@
 :if ([:len [/ip/dns/static/find where name="ilinyi.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ilinyi.net" }
 :if ([:len [/ip/dns/static/find where name="ilixiangguo.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ilixiangguo.com" }
 :if ([:len [/ip/dns/static/find where name="iliyu.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: iliyu.com" }
-:if ([:len [/ip/dns/static/find where name="illl.xyz" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: illl.xyz" }
 :if ([:len [/ip/dns/static/find where name="ilmgq.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ilmgq.com" }
 :if ([:len [/ip/dns/static/find where name="ilohas.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ilohas.com" }
 :if ([:len [/ip/dns/static/find where name="iloli.bid" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: iloli.bid" }
@@ -49925,7 +49887,6 @@
 :if ([:len [/ip/dns/static/find where name="jc315.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jc315.com" }
 :if ([:len [/ip/dns/static/find where name="jc35.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jc35.com" }
 :if ([:len [/ip/dns/static/find where name="jc56.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jc56.com" }
-:if ([:len [/ip/dns/static/find where name="jc615cezcq.world" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jc615cezcq.world" }
 :if ([:len [/ip/dns/static/find where name="jc808.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jc808.com" }
 :if ([:len [/ip/dns/static/find where name="jc85.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jc85.com" }
 :if ([:len [/ip/dns/static/find where name="jc88.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jc88.net" }
@@ -50975,7 +50936,6 @@
 :if ([:len [/ip/dns/static/find where name="jiejichengshi.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jiejichengshi.com" }
 :if ([:len [/ip/dns/static/find where name="jiejing.fun" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jiejing.fun" }
 :if ([:len [/ip/dns/static/find where name="jiekenmould.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jiekenmould.com" }
-:if ([:len [/ip/dns/static/find where name="jiekon.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jiekon.com" }
 :if ([:len [/ip/dns/static/find where name="jiekou.ltd" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jiekou.ltd" }
 :if ([:len [/ip/dns/static/find where name="jieku.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jieku.com" }
 :if ([:len [/ip/dns/static/find where name="jielaigroup.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jielaigroup.com" }
@@ -51846,7 +51806,6 @@
 :if ([:len [/ip/dns/static/find where name="jiuyangongshe.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jiuyangongshe.com" }
 :if ([:len [/ip/dns/static/find where name="jiuyaowangluo.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jiuyaowangluo.com" }
 :if ([:len [/ip/dns/static/find where name="jiuyejia.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jiuyejia.com" }
-:if ([:len [/ip/dns/static/find where name="jiuyew.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jiuyew.com" }
 :if ([:len [/ip/dns/static/find where name="jiuyezhinan.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jiuyezhinan.com" }
 :if ([:len [/ip/dns/static/find where name="jiuyf.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jiuyf.com" }
 :if ([:len [/ip/dns/static/find where name="jiuyi120.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: jiuyi120.com" }
@@ -57697,7 +57656,6 @@
 :if ([:len [/ip/dns/static/find where name="letwind.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: letwind.com" }
 :if ([:len [/ip/dns/static/find where name="letwx.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: letwx.com" }
 :if ([:len [/ip/dns/static/find where name="leuok.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: leuok.com" }
-:if ([:len [/ip/dns/static/find where name="leux.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: leux.net" }
 :if ([:len [/ip/dns/static/find where name="levcauto.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: levcauto.com" }
 :if ([:len [/ip/dns/static/find where name="levect.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: levect.com" }
 :if ([:len [/ip/dns/static/find where name="level8cases.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: level8cases.com" }
@@ -58222,7 +58180,6 @@
 :if ([:len [/ip/dns/static/find where name="lih-invest.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: lih-invest.com" }
 :if ([:len [/ip/dns/static/find where name="lihang-expo.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: lihang-expo.com" }
 :if ([:len [/ip/dns/static/find where name="lihaoshuyuan.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: lihaoshuyuan.com" }
-:if ([:len [/ip/dns/static/find where name="liheiat.xyz" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: liheiat.xyz" }
 :if ([:len [/ip/dns/static/find where name="liheng1688.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: liheng1688.com" }
 :if ([:len [/ip/dns/static/find where name="lihengjh.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: lihengjh.com" }
 :if ([:len [/ip/dns/static/find where name="lihong.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: lihong.net" }
@@ -58779,7 +58736,6 @@
 :if ([:len [/ip/dns/static/find where name="liulixuexiao.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: liulixuexiao.com" }
 :if ([:len [/ip/dns/static/find where name="liulj.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: liulj.com" }
 :if ([:len [/ip/dns/static/find where name="liulv.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: liulv.net" }
-:if ([:len [/ip/dns/static/find where name="liumapp.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: liumapp.com" }
 :if ([:len [/ip/dns/static/find where name="liumeinet.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: liumeinet.com" }
 :if ([:len [/ip/dns/static/find where name="liuming.work" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: liuming.work" }
 :if ([:len [/ip/dns/static/find where name="liumuzulin.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: liumuzulin.com" }
@@ -59961,7 +59917,6 @@
 :if ([:len [/ip/dns/static/find where name="luohanyu.cc" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: luohanyu.cc" }
 :if ([:len [/ip/dns/static/find where name="luohuedu.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: luohuedu.net" }
 :if ([:len [/ip/dns/static/find where name="luojiaci.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: luojiaci.net" }
-:if ([:len [/ip/dns/static/find where name="luojiadeyi.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: luojiadeyi.com" }
 :if ([:len [/ip/dns/static/find where name="luojilab.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: luojilab.com" }
 :if ([:len [/ip/dns/static/find where name="luojiweiye.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: luojiweiye.com" }
 :if ([:len [/ip/dns/static/find where name="luokuang.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: luokuang.com" }
@@ -60056,7 +60011,6 @@
 :if ([:len [/ip/dns/static/find where name="luxuanart.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: luxuanart.com" }
 :if ([:len [/ip/dns/static/find where name="luxuqing.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: luxuqing.com" }
 :if ([:len [/ip/dns/static/find where name="luxurybrandmall.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: luxurybrandmall.com" }
-:if ([:len [/ip/dns/static/find where name="luxurychina.org" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: luxurychina.org" }
 :if ([:len [/ip/dns/static/find where name="luxurymany.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: luxurymany.com" }
 :if ([:len [/ip/dns/static/find where name="luxuryshopwatch.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: luxuryshopwatch.com" }
 :if ([:len [/ip/dns/static/find where name="luxvisions-inno.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: luxvisions-inno.com" }
@@ -61150,7 +61104,6 @@
 :if ([:len [/ip/dns/static/find where name="mantianfei.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: mantianfei.net" }
 :if ([:len [/ip/dns/static/find where name="mantusy.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: mantusy.com" }
 :if ([:len [/ip/dns/static/find where name="manulife-sinochem.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: manulife-sinochem.com" }
-:if ([:len [/ip/dns/static/find where name="manuscripk.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: manuscripk.com" }
 :if ([:len [/ip/dns/static/find where name="manwahholdings.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: manwahholdings.com" }
 :if ([:len [/ip/dns/static/find where name="manxing.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: manxing.net" }
 :if ([:len [/ip/dns/static/find where name="manxiu-law.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: manxiu-law.com" }
@@ -63325,7 +63278,6 @@
 :if ([:len [/ip/dns/static/find where name="modevol.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: modevol.com" }
 :if ([:len [/ip/dns/static/find where name="modian.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: modian.com" }
 :if ([:len [/ip/dns/static/find where name="modianverse.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: modianverse.com" }
-:if ([:len [/ip/dns/static/find where name="modificatiy.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: modificatiy.com" }
 :if ([:len [/ip/dns/static/find where name="modooplay.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: modooplay.com" }
 :if ([:len [/ip/dns/static/find where name="modouwangluo.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: modouwangluo.com" }
 :if ([:len [/ip/dns/static/find where name="modstart.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: modstart.com" }
@@ -66437,7 +66389,6 @@
 :if ([:len [/ip/dns/static/find where name="nndegas.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: nndegas.com" }
 :if ([:len [/ip/dns/static/find where name="nndims.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: nndims.com" }
 :if ([:len [/ip/dns/static/find where name="nndj168.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: nndj168.com" }
-:if ([:len [/ip/dns/static/find where name="nndjxcl.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: nndjxcl.com" }
 :if ([:len [/ip/dns/static/find where name="nndsj.co" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: nndsj.co" }
 :if ([:len [/ip/dns/static/find where name="nndssk.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: nndssk.com" }
 :if ([:len [/ip/dns/static/find where name="nnduyi.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: nnduyi.com" }
@@ -67117,7 +67068,6 @@
 :if ([:len [/ip/dns/static/find where name="nuoshell.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: nuoshell.com" }
 :if ([:len [/ip/dns/static/find where name="nuoshou2023.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: nuoshou2023.com" }
 :if ([:len [/ip/dns/static/find where name="nuosike.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: nuosike.com" }
-:if ([:len [/ip/dns/static/find where name="nuoxun.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: nuoxun.com" }
 :if ([:len [/ip/dns/static/find where name="nuoyasite.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: nuoyasite.com" }
 :if ([:len [/ip/dns/static/find where name="nuoye.xyz" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: nuoye.xyz" }
 :if ([:len [/ip/dns/static/find where name="nuozhensh.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: nuozhensh.com" }
@@ -70634,7 +70584,6 @@
 :if ([:len [/ip/dns/static/find where name="q6u.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: q6u.com" }
 :if ([:len [/ip/dns/static/find where name="q88b.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: q88b.net" }
 :if ([:len [/ip/dns/static/find where name="q88c.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: q88c.net" }
-:if ([:len [/ip/dns/static/find where name="q96bq8m39p.world" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: q96bq8m39p.world" }
 :if ([:len [/ip/dns/static/find where name="qa114.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: qa114.com" }
 :if ([:len [/ip/dns/static/find where name="qacctv.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: qacctv.com" }
 :if ([:len [/ip/dns/static/find where name="qacn.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: qacn.net" }
@@ -71928,7 +71877,6 @@
 :if ([:len [/ip/dns/static/find where name="qjwhzs.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: qjwhzs.com" }
 :if ([:len [/ip/dns/static/find where name="qjxgold.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: qjxgold.com" }
 :if ([:len [/ip/dns/static/find where name="qjxns.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: qjxns.com" }
-:if ([:len [/ip/dns/static/find where name="qjystang.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: qjystang.com" }
 :if ([:len [/ip/dns/static/find where name="qjzl.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: qjzl.com" }
 :if ([:len [/ip/dns/static/find where name="qjzyy.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: qjzyy.com" }
 :if ([:len [/ip/dns/static/find where name="qk01.cc" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: qk01.cc" }
@@ -74333,7 +74281,6 @@
 :if ([:len [/ip/dns/static/find where name="roudns.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: roudns.com" }
 :if ([:len [/ip/dns/static/find where name="rouexdmv.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: rouexdmv.com" }
 :if ([:len [/ip/dns/static/find where name="roujiaosuo.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: roujiaosuo.com" }
-:if ([:len [/ip/dns/static/find where name="roukabz.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: roukabz.com" }
 :if ([:len [/ip/dns/static/find where name="roule.org" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: roule.org" }
 :if ([:len [/ip/dns/static/find where name="roundexpo.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: roundexpo.com" }
 :if ([:len [/ip/dns/static/find where name="roundyule.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: roundyule.com" }
@@ -75283,7 +75230,6 @@
 :if ([:len [/ip/dns/static/find where name="sast.fun" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: sast.fun" }
 :if ([:len [/ip/dns/static/find where name="sast.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: sast.net" }
 :if ([:len [/ip/dns/static/find where name="sat0.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: sat0.net" }
-:if ([:len [/ip/dns/static/find where name="satellitestress.st" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: satellitestress.st" }
 :if ([:len [/ip/dns/static/find where name="satgssb.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: satgssb.com" }
 :if ([:len [/ip/dns/static/find where name="sator.tech" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: sator.tech" }
 :if ([:len [/ip/dns/static/find where name="satpro.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: satpro.com" }
@@ -75726,7 +75672,6 @@
 :if ([:len [/ip/dns/static/find where name="scrsw.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: scrsw.net" }
 :if ([:len [/ip/dns/static/find where name="scrsy.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: scrsy.net" }
 :if ([:len [/ip/dns/static/find where name="scrumcn.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: scrumcn.com" }
-:if ([:len [/ip/dns/static/find where name="scs-jianyu.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: scs-jianyu.com" }
 :if ([:len [/ip/dns/static/find where name="scscms.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: scscms.com" }
 :if ([:len [/ip/dns/static/find where name="scsddyf.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: scsddyf.com" }
 :if ([:len [/ip/dns/static/find where name="scsdzxh.org" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: scsdzxh.org" }
@@ -76011,7 +75956,6 @@
 :if ([:len [/ip/dns/static/find where name="sdhydl.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: sdhydl.com" }
 :if ([:len [/ip/dns/static/find where name="sdhynytc.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: sdhynytc.com" }
 :if ([:len [/ip/dns/static/find where name="sdhzgs.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: sdhzgs.com" }
-:if ([:len [/ip/dns/static/find where name="sdi23.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: sdi23.com" }
 :if ([:len [/ip/dns/static/find where name="sdiandian.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: sdiandian.com" }
 :if ([:len [/ip/dns/static/find where name="sdiccapital.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: sdiccapital.com" }
 :if ([:len [/ip/dns/static/find where name="sdicgdny.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: sdicgdny.com" }
@@ -76546,7 +76490,6 @@
 :if ([:len [/ip/dns/static/find where name="senlinjimore.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: senlinjimore.com" }
 :if ([:len [/ip/dns/static/find where name="senmiaoliuxue.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: senmiaoliuxue.com" }
 :if ([:len [/ip/dns/static/find where name="senmiaoschool.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: senmiaoschool.com" }
-:if ([:len [/ip/dns/static/find where name="senorsen.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: senorsen.com" }
 :if ([:len [/ip/dns/static/find where name="senpian.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: senpian.com" }
 :if ([:len [/ip/dns/static/find where name="senra.me" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: senra.me" }
 :if ([:len [/ip/dns/static/find where name="sense-hk.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: sense-hk.com" }
@@ -77103,7 +77046,6 @@
 :if ([:len [/ip/dns/static/find where name="shanghaivet.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: shanghaivet.com" }
 :if ([:len [/ip/dns/static/find where name="shanghaiwater.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: shanghaiwater.com" }
 :if ([:len [/ip/dns/static/find where name="shanghaiweicon.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: shanghaiweicon.com" }
-:if ([:len [/ip/dns/static/find where name="shanghaixuejia.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: shanghaixuejia.com" }
 :if ([:len [/ip/dns/static/find where name="shanghaiyinyang.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: shanghaiyinyang.com" }
 :if ([:len [/ip/dns/static/find where name="shanghaiyk.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: shanghaiyk.com" }
 :if ([:len [/ip/dns/static/find where name="shanghaiyouxi.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: shanghaiyouxi.com" }
@@ -77818,7 +77760,6 @@
 :if ([:len [/ip/dns/static/find where name="shibor.org" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: shibor.org" }
 :if ([:len [/ip/dns/static/find where name="shicai.biz" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: shicai.biz" }
 :if ([:len [/ip/dns/static/find where name="shicaidai.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: shicaidai.com" }
-:if ([:len [/ip/dns/static/find where name="shicaizhanlan.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: shicaizhanlan.com" }
 :if ([:len [/ip/dns/static/find where name="shicehao.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: shicehao.com" }
 :if ([:len [/ip/dns/static/find where name="shichangbu.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: shichangbu.com" }
 :if ([:len [/ip/dns/static/find where name="shicheng6.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: shicheng6.com" }
@@ -84357,6 +84298,7 @@
 :if ([:len [/ip/dns/static/find where name="tegoushe.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: tegoushe.com" }
 :if ([:len [/ip/dns/static/find where name="tegvzpvz.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: tegvzpvz.com" }
 :if ([:len [/ip/dns/static/find where name="tehang.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: tehang.com" }
+:if ([:len [/ip/dns/static/find where name="tehd2r.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: tehd2r.com" }
 :if ([:len [/ip/dns/static/find where name="tehlin-bj.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: tehlin-bj.com" }
 :if ([:len [/ip/dns/static/find where name="tehub.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: tehub.com" }
 :if ([:len [/ip/dns/static/find where name="tehuituan.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: tehuituan.com" }
@@ -84757,7 +84699,6 @@
 :if ([:len [/ip/dns/static/find where name="terra-2-g.djicdn.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: terra-2-g.djicdn.com" }
 :if ([:len [/ip/dns/static/find where name="terra-cn.djiservice.org" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: terra-cn.djiservice.org" }
 :if ([:len [/ip/dns/static/find where name="terra-master.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: terra-master.com" }
-:if ([:len [/ip/dns/static/find where name="terrabbs.ink" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: terrabbs.ink" }
 :if ([:len [/ip/dns/static/find where name="terran.tech" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: terran.tech" }
 :if ([:len [/ip/dns/static/find where name="terransforce.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: terransforce.com" }
 :if ([:len [/ip/dns/static/find where name="terratribes.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: terratribes.com" }
@@ -88081,7 +88022,6 @@
 :if ([:len [/ip/dns/static/find where name="ukpathway.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ukpathway.com" }
 :if ([:len [/ip/dns/static/find where name="ukqu.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ukqu.com" }
 :if ([:len [/ip/dns/static/find where name="ukrainevisacenter.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ukrainevisacenter.com" }
-:if ([:len [/ip/dns/static/find where name="ukubang.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ukubang.com" }
 :if ([:len [/ip/dns/static/find where name="ukui.org" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ukui.org" }
 :if ([:len [/ip/dns/static/find where name="ukusk12.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ukusk12.com" }
 :if ([:len [/ip/dns/static/find where name="ukvisacenterd.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: ukvisacenterd.com" }
@@ -96003,7 +95943,6 @@
 :if ([:len [/ip/dns/static/find where name="xintiaogroup.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xintiaogroup.com" }
 :if ([:len [/ip/dns/static/find where name="xintiaolv.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xintiaolv.com" }
 :if ([:len [/ip/dns/static/find where name="xintiaoyouxi.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xintiaoyouxi.com" }
-:if ([:len [/ip/dns/static/find where name="xintongwang.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xintongwang.com" }
 :if ([:len [/ip/dns/static/find where name="xintuan.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xintuan.com" }
 :if ([:len [/ip/dns/static/find where name="xintucdn.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xintucdn.com" }
 :if ([:len [/ip/dns/static/find where name="xintuosoft.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xintuosoft.com" }
@@ -96933,7 +96872,6 @@
 :if ([:len [/ip/dns/static/find where name="xn--zfru1ggxt.fun" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xn--zfru1ggxt.fun" }
 :if ([:len [/ip/dns/static/find where name="xn--zwtr2f7xebqvx24ax9a.xn--3ds443g" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xn--zwtr2f7xebqvx24ax9a.xn--3ds443g" }
 :if ([:len [/ip/dns/static/find where name="xn0.cc" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xn0.cc" }
-:if ([:len [/ip/dns/static/find where name="xn121.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xn121.com" }
 :if ([:len [/ip/dns/static/find where name="xna8.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xna8.com" }
 :if ([:len [/ip/dns/static/find where name="xnara.org" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xnara.org" }
 :if ([:len [/ip/dns/static/find where name="xnb.me" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xnb.me" }
@@ -97335,7 +97273,6 @@
 :if ([:len [/ip/dns/static/find where name="xuebangsoft.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xuebangsoft.com" }
 :if ([:len [/ip/dns/static/find where name="xuebasou.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xuebasou.com" }
 :if ([:len [/ip/dns/static/find where name="xuebawang.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xuebawang.net" }
-:if ([:len [/ip/dns/static/find where name="xuecaijie.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xuecaijie.com" }
 :if ([:len [/ip/dns/static/find where name="xuecan.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xuecan.net" }
 :if ([:len [/ip/dns/static/find where name="xueche.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xueche.com" }
 :if ([:len [/ip/dns/static/find where name="xuechebu.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: xuechebu.com" }
@@ -99500,7 +99437,6 @@
 :if ([:len [/ip/dns/static/find where name="yigoonet.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yigoonet.com" }
 :if ([:len [/ip/dns/static/find where name="yigouu.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yigouu.com" }
 :if ([:len [/ip/dns/static/find where name="yiguanba.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yiguanba.com" }
-:if ([:len [/ip/dns/static/find where name="yiguanghuagong.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yiguanghuagong.com" }
 :if ([:len [/ip/dns/static/find where name="yiguo.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yiguo.com" }
 :if ([:len [/ip/dns/static/find where name="yihafo.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yihafo.com" }
 :if ([:len [/ip/dns/static/find where name="yihaikerry.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yihaikerry.net" }
@@ -99846,7 +99782,6 @@
 :if ([:len [/ip/dns/static/find where name="yinmaojx.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yinmaojx.com" }
 :if ([:len [/ip/dns/static/find where name="yinmishu.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yinmishu.com" }
 :if ([:len [/ip/dns/static/find where name="yinning.vip" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yinning.vip" }
-:if ([:len [/ip/dns/static/find where name="yinongtao.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yinongtao.com" }
 :if ([:len [/ip/dns/static/find where name="yinpiao.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yinpiao.com" }
 :if ([:len [/ip/dns/static/find where name="yinqiao.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yinqiao.com" }
 :if ([:len [/ip/dns/static/find where name="yinqiaogroup.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yinqiaogroup.com" }
@@ -99865,6 +99800,7 @@
 :if ([:len [/ip/dns/static/find where name="yinuoedu.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yinuoedu.net" }
 :if ([:len [/ip/dns/static/find where name="yinuofuli.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yinuofuli.com" }
 :if ([:len [/ip/dns/static/find where name="yinuotech.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yinuotech.com" }
+:if ([:len [/ip/dns/static/find where name="yinxhu.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yinxhu.com" }
 :if ([:len [/ip/dns/static/find where name="yinxiang.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yinxiang.com" }
 :if ([:len [/ip/dns/static/find where name="yinxiangart.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yinxiangart.com" }
 :if ([:len [/ip/dns/static/find where name="yinxianggame.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yinxianggame.com" }
@@ -99918,6 +99854,7 @@
 :if ([:len [/ip/dns/static/find where name="yiqi.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yiqi.com" }
 :if ([:len [/ip/dns/static/find where name="yiqi35.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yiqi35.com" }
 :if ([:len [/ip/dns/static/find where name="yiqi4.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yiqi4.com" }
+:if ([:len [/ip/dns/static/find where name="yiqiaigc.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yiqiaigc.com" }
 :if ([:len [/ip/dns/static/find where name="yiqianbao.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yiqianbao.com" }
 :if ([:len [/ip/dns/static/find where name="yiqianbao.net" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yiqianbao.net" }
 :if ([:len [/ip/dns/static/find where name="yiqianlian.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: yiqianlian.com" }
@@ -103472,6 +103409,7 @@
 :if ([:len [/ip/dns/static/find where name="zen-est.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zen-est.com" }
 :if ([:len [/ip/dns/static/find where name="zencheer.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zencheer.com" }
 :if ([:len [/ip/dns/static/find where name="zengenti.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zengenti.com" }
+:if ([:len [/ip/dns/static/find where name="zengjt.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zengjt.com" }
 :if ([:len [/ip/dns/static/find where name="zengjunpeng.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zengjunpeng.com" }
 :if ([:len [/ip/dns/static/find where name="zengjunyin.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zengjunyin.com" }
 :if ([:len [/ip/dns/static/find where name="zenglong3d.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zenglong3d.com" }
@@ -105132,7 +105070,6 @@
 :if ([:len [/ip/dns/static/find where name="zhugeculture.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zhugeculture.com" }
 :if ([:len [/ip/dns/static/find where name="zhugefang.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zhugefang.com" }
 :if ([:len [/ip/dns/static/find where name="zhugeio.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zhugeio.com" }
-:if ([:len [/ip/dns/static/find where name="zhugejianzhi.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zhugejianzhi.com" }
 :if ([:len [/ip/dns/static/find where name="zhugexuetang.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zhugexuetang.com" }
 :if ([:len [/ip/dns/static/find where name="zhuhai-holitel.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zhuhai-holitel.com" }
 :if ([:len [/ip/dns/static/find where name="zhuhaidutyfree.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zhuhaidutyfree.com" }
@@ -106131,6 +106068,7 @@
 :if ([:len [/ip/dns/static/find where name="zjxindongyang.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zjxindongyang.com" }
 :if ([:len [/ip/dns/static/find where name="zjxindu.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zjxindu.com" }
 :if ([:len [/ip/dns/static/find where name="zjxinghe.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zjxinghe.com" }
+:if ([:len [/ip/dns/static/find where name="zjxingyun.xin" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zjxingyun.xin" }
 :if ([:len [/ip/dns/static/find where name="zjxinyun.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zjxinyun.com" }
 :if ([:len [/ip/dns/static/find where name="zjxjrc.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zjxjrc.com" }
 :if ([:len [/ip/dns/static/find where name="zjxlmb.com" comment!="routeros-china-lists:domains"]] > 0) do={ :error "DNS name conflict: zjxlmb.com" }
@@ -107961,7 +107899,6 @@ add name="027zb.com" type=FWD match-subdomain=yes comment="routeros-china-lists:
 add name="027zikao.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="027zpw.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="028-xhxgt.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="0289kh1448.xin" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="028csc.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="028desite.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="028f.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -108564,7 +108501,6 @@ add name="0l7mqk1284.xin" type=FWD match-subdomain=yes comment="routeros-china-l
 add name="0leb5s268.xin" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="0lircg1235.xin" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="0m7eaq04292.xin" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="0mbvyf1437.xin" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="0me14c18373.xin" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="0mfqi124198.xin" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="0mk9ht2449.xin" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -111553,7 +111489,6 @@ add name="3dmgame.hk" type=FWD match-subdomain=yes comment="routeros-china-lists
 add name="3dmgame.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="3dmjiasu.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="3dmomoda.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="3dmxku.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="3doe.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="3dsjw.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="3dsnail.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -111927,7 +111862,6 @@ add name="45fan.com" type=FWD match-subdomain=yes comment="routeros-china-lists:
 add name="45inst.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="45io.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="45it.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="45ns.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="45r.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="45te.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="45win.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -112560,7 +112494,6 @@ add name="51qumi.com" type=FWD match-subdomain=yes comment="routeros-china-lists
 add name="51quzhe.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="51race.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="51rc.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="51read.site" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="51recovery.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="51rencai.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="51render.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -114271,7 +114204,6 @@ add name="71714.com" type=FWD match-subdomain=yes comment="routeros-china-lists:
 add name="7172737.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="7176.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="717c.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="717down.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="71908.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="7192.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="719400.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -114703,7 +114635,6 @@ add name="7yundns.com" type=FWD match-subdomain=yes comment="routeros-china-list
 add name="7yylucky.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="7yz.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="7yzone.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="7z4bz6e2cp.world" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="7zhan.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="7zkj.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="7zm.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -114906,7 +114837,6 @@ add name="848.com" type=FWD match-subdomain=yes comment="routeros-china-lists:do
 add name="848.tv" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="849558.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="84ke.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="84ktv.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="84ny.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="850718.xyz" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="85229666.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -115650,6 +115580,7 @@ add name="95013.com" type=FWD match-subdomain=yes comment="routeros-china-lists:
 add name="95021.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="95081.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="950901.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
+add name="950k835945.cc" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="95105105.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="95105369.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="95105555.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -116214,8 +116145,6 @@ add name="a5idc.net" type=FWD match-subdomain=yes comment="routeros-china-lists:
 add name="a5j.cc" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="a5lt.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="a5xiazai.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="a6api.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="a6api.vip" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="a6h8.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="a700in.ren" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="a766.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -117253,7 +117182,6 @@ add name="aier0755.com" type=FWD match-subdomain=yes comment="routeros-china-lis
 add name="aier0771.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="aier0775.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="aierchina.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="aierfano.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="aierhb.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="aierhs.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="aierlz.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -117464,7 +117392,6 @@ add name="aiqiangua.com" type=FWD match-subdomain=yes comment="routeros-china-li
 add name="aiqianxq.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="aiqibaba.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="aiqicha.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="aiqiche.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="aiqin.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="aiqisoft.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="aiqiye.cc" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -118543,7 +118470,6 @@ add name="annelhair.com" type=FWD match-subdomain=yes comment="routeros-china-li
 add name="annhe.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="anniekids.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="annil.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="annoron.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="annto.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="annuoxun.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="anoah.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -118700,7 +118626,6 @@ add name="anye.xyz" type=FWD match-subdomain=yes comment="routeros-china-lists:d
 add name="anyelse.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="anyew.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="anyforprint.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="anyforweb.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="anygame.info" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="anyihua.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="anyimai.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -119494,7 +119419,6 @@ add name="atanyu.com" type=FWD match-subdomain=yes comment="routeros-china-lists
 add name="ataokeji.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="atatech.org" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="atats.shop" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="atbug.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="atc-sh.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="atcc360.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="atchip.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -120986,7 +120910,6 @@ add name="bbanp.com" type=FWD match-subdomain=yes comment="routeros-china-lists:
 add name="bbaod.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="bbaqw.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="bbb1415.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="bbbaaa.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="bbbao.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="bbbtgo.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="bbcagroup.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -123059,7 +122982,6 @@ add name="black-unique.com" type=FWD match-subdomain=yes comment="routeros-china
 add name="blackbirdsport.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="blackdir.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="blackdragon.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="blackeep.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="blackh4t.org" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="blackint3.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="blackluxury.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -123912,7 +123834,6 @@ add name="btcha.com" type=FWD match-subdomain=yes comment="routeros-china-lists:
 add name="btclass.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="btcqingbao.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="btcside.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="btcwatch.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="btcxue.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="btd56.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="btdair.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -124509,7 +124430,6 @@ add name="c3x.me" type=FWD match-subdomain=yes comment="routeros-china-lists:dom
 add name="c4006.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="c4008.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="c437dfd45f96b488.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="c4752e8a51.vip" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="c4d.live" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="c4datc.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="c4dcn.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -124875,7 +124795,6 @@ add name="canjio.com" type=FWD match-subdomain=yes comment="routeros-china-lists
 add name="cankao100.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="cankaoshouce.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="cankaoxiaoxi.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="cankaoxx.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="canlanjy.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="canonpumps.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="canpoint.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -126370,7 +126289,6 @@ add name="cguardian.com" type=FWD match-subdomain=yes comment="routeros-china-li
 add name="cgufo.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="cguiw.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="cgutech.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="cgvoo.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="cgwang.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="cgwenjian.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="cgwic.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -128228,7 +128146,6 @@ add name="chinemiss.com" type=FWD match-subdomain=yes comment="routeros-china-li
 add name="chinese-no1.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="chinese315.org" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="chineseacc.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="chineseafs.org" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="chineseall.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="chinesechip.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="chinesecio.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -128336,7 +128253,6 @@ add name="chn-cstc.com" type=FWD match-subdomain=yes comment="routeros-china-lis
 add name="chn-das.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="chn0769.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="chn112.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="chnart.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="chnau99999.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="chnboxing.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="chnbsg.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -132292,7 +132208,6 @@ add name="ctfile.com" type=FWD match-subdomain=yes comment="routeros-china-lists
 add name="ctfile.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="ctfmall.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="ctfo.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="ctftools.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="ctfund.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="ctgapp.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="ctgcdn.biz" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -133044,7 +132959,6 @@ add name="dachengzi.net" type=FWD match-subdomain=yes comment="routeros-china-li
 add name="dachkj.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="dachuanchina.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="dachuizichan.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="dachun.tv" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="dada114.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="dada360.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="dadaabc.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -133995,7 +133909,6 @@ add name="ddztv.com" type=FWD match-subdomain=yes comment="routeros-china-lists:
 add name="ddzui.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="ddzuwu.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="de-ele.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="de-moe.org" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="de-tencentclb.cloud" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="de-tencentclb.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="de-tencentclb.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -138066,7 +137979,6 @@ add name="emengju.com" type=FWD match-subdomain=yes comment="routeros-china-list
 add name="emeok.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="emepu.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="emeratech.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="emergencyexit.xyz" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="emfuture.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="eminsheng.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="emjianshen.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -140314,7 +140226,6 @@ add name="firstpvm.com" type=FWD match-subdomain=yes comment="routeros-china-lis
 add name="firsunbioscience.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="firwinds.site" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="fiscan007.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="fisdhu.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="fish2bird.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="fish3000.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="fishcn.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -141813,7 +141724,6 @@ add name="fzjs.work" type=FWD match-subdomain=yes comment="routeros-china-lists:
 add name="fzjxr.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="fzjxw.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="fzkjg.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="fzl7.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="fzlawyers.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="fzlft.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="fzlizhi.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -143159,7 +143069,6 @@ add name="getmarkman.com" type=FWD match-subdomain=yes comment="routeros-china-l
 add name="getpm.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="getquicker.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="getrebuild.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="getsurfboard.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="gettopacoustic.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="getu.fun" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="getui.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -145461,7 +145370,6 @@ add name="guwendao.net" type=FWD match-subdomain=yes comment="routeros-china-lis
 add name="guwenxuexi.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="guwu121.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="guxiang.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="guxunw.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="guyizisha.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="guyuehe.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="guyuehome.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -148537,6 +148445,7 @@ add name="haoappa.com" type=FWD match-subdomain=yes comment="routeros-china-list
 add name="haoayi.xyz" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="haobangni.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="haobangscm.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
+add name="haobird.site" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="haobtc.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="haocai.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="haocaiqi.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -149194,7 +149103,6 @@ add name="hbrcxcl.com" type=FWD match-subdomain=yes comment="routeros-china-list
 add name="hbrdt.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="hbrebond.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="hbriso.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="hbrmhospital.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="hbrsks.co" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="hbrsks.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="hbrsksw.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -150087,7 +149995,6 @@ add name="hewascreen.com" type=FWD match-subdomain=yes comment="routeros-china-l
 add name="heweather.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="hewebgl.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="heweifurniture.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="hewukeji.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="hexaamc.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="hexagonsemi.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="hexchip.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -150505,7 +150412,6 @@ add name="hifengli.com" type=FWD match-subdomain=yes comment="routeros-china-lis
 add name="hifi168.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="hificat.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="hifidiy.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="hifime.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="hifiok.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="hifishuo.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="hifiveai.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -151903,7 +151809,6 @@ add name="hotcoin.com" type=FWD match-subdomain=yes comment="routeros-china-list
 add name="hotdb.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="hoteamsoft.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="hoteastday.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="hotelbaijin.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="hotelcis.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="hotelgg.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="hotelincn.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -152509,7 +152414,6 @@ add name="huaco908.com" type=FWD match-subdomain=yes comment="routeros-china-lis
 add name="huacolor.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="huada120.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="huadachem.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="huadan.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="huadehyd.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="huaderack.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="huadian360.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -152806,7 +152710,6 @@ add name="huapontshengchem.com" type=FWD match-subdomain=yes comment="routeros-c
 add name="huaqiaobang.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="huaqidigital.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="huaqin.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="huaqinchi.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="huaqingkeji.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="huaqingtax.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="huaqiu.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -153121,7 +153024,6 @@ add name="huichengip.com" type=FWD match-subdomain=yes comment="routeros-china-l
 add name="huichenglawyer.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="huichengy.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="huichewang.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="huichongduo.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="huichuangjialife.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="huichuangzhanlan.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="huida18.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -154717,7 +154619,6 @@ add name="iappsafe.com" type=FWD match-subdomain=yes comment="routeros-china-lis
 add name="iappsign.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="iappstoday.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="iapptry.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="iars-wuhan.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="iask-media.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="iask.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="iask.in" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -155768,7 +155669,6 @@ add name="ilinuxkernel.com" type=FWD match-subdomain=yes comment="routeros-china
 add name="ilinyi.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="ilixiangguo.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="iliyu.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="illl.xyz" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="ilmgq.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="ilohas.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="iloli.bid" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -157581,7 +157481,6 @@ add name="jc170.com" type=FWD match-subdomain=yes comment="routeros-china-lists:
 add name="jc315.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="jc35.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="jc56.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="jc615cezcq.world" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="jc808.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="jc85.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="jc88.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -158631,7 +158530,6 @@ add name="jiehunmishu.com" type=FWD match-subdomain=yes comment="routeros-china-
 add name="jiejichengshi.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="jiejing.fun" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="jiekenmould.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="jiekon.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="jiekou.ltd" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="jieku.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="jielaigroup.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -159502,7 +159400,6 @@ add name="jiuyang.com" type=FWD match-subdomain=yes comment="routeros-china-list
 add name="jiuyangongshe.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="jiuyaowangluo.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="jiuyejia.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="jiuyew.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="jiuyezhinan.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="jiuyf.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="jiuyi120.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -165353,7 +165250,6 @@ add name="letvstore.com" type=FWD match-subdomain=yes comment="routeros-china-li
 add name="letwind.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="letwx.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="leuok.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="leux.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="levcauto.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="levect.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="level8cases.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -165878,7 +165774,6 @@ add name="liguosong.com" type=FWD match-subdomain=yes comment="routeros-china-li
 add name="lih-invest.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="lihang-expo.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="lihaoshuyuan.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="liheiat.xyz" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="liheng1688.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="lihengjh.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="lihong.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -166435,7 +166330,6 @@ add name="liulishuo.work" type=FWD match-subdomain=yes comment="routeros-china-l
 add name="liulixuexiao.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="liulj.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="liulv.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="liumapp.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="liumeinet.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="liuming.work" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="liumuzulin.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -167617,7 +167511,6 @@ add name="luohanacademy.com" type=FWD match-subdomain=yes comment="routeros-chin
 add name="luohanyu.cc" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="luohuedu.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="luojiaci.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="luojiadeyi.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="luojilab.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="luojiweiye.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="luokuang.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -167712,7 +167605,6 @@ add name="luxtarget.com" type=FWD match-subdomain=yes comment="routeros-china-li
 add name="luxuanart.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="luxuqing.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="luxurybrandmall.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="luxurychina.org" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="luxurymany.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="luxuryshopwatch.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="luxvisions-inno.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -168806,7 +168698,6 @@ add name="mantewei.com" type=FWD match-subdomain=yes comment="routeros-china-lis
 add name="mantianfei.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="mantusy.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="manulife-sinochem.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="manuscripk.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="manwahholdings.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="manxing.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="manxiu-law.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -170981,7 +170872,6 @@ add name="modernweekly.com" type=FWD match-subdomain=yes comment="routeros-china
 add name="modevol.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="modian.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="modianverse.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="modificatiy.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="modooplay.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="modouwangluo.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="modstart.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -174093,7 +173983,6 @@ add name="nnddxd.com" type=FWD match-subdomain=yes comment="routeros-china-lists
 add name="nndegas.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="nndims.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="nndj168.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="nndjxcl.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="nndsj.co" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="nndssk.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="nnduyi.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -174773,7 +174662,6 @@ add name="nuonuo.com" type=FWD match-subdomain=yes comment="routeros-china-lists
 add name="nuoshell.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="nuoshou2023.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="nuosike.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="nuoxun.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="nuoyasite.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="nuoye.xyz" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="nuozhensh.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -178290,7 +178178,6 @@ add name="q6haqi.com" type=FWD match-subdomain=yes comment="routeros-china-lists
 add name="q6u.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="q88b.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="q88c.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="q96bq8m39p.world" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="qa114.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="qacctv.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="qacn.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -179584,7 +179471,6 @@ add name="qjwenming.com" type=FWD match-subdomain=yes comment="routeros-china-li
 add name="qjwhzs.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="qjxgold.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="qjxns.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="qjystang.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="qjzl.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="qjzyy.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="qk01.cc" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -181989,7 +181875,6 @@ add name="rouding.com" type=FWD match-subdomain=yes comment="routeros-china-list
 add name="roudns.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="rouexdmv.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="roujiaosuo.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="roukabz.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="roule.org" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="roundexpo.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="roundyule.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -182939,7 +182824,6 @@ add name="sasseur1989.com" type=FWD match-subdomain=yes comment="routeros-china-
 add name="sast.fun" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="sast.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="sat0.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="satellitestress.st" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="satgssb.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="sator.tech" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="satpro.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -183382,7 +183266,6 @@ add name="scrqw.com" type=FWD match-subdomain=yes comment="routeros-china-lists:
 add name="scrsw.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="scrsy.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="scrumcn.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="scs-jianyu.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="scscms.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="scsddyf.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="scsdzxh.org" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -183667,7 +183550,6 @@ add name="sdhxsj.com" type=FWD match-subdomain=yes comment="routeros-china-lists
 add name="sdhydl.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="sdhynytc.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="sdhzgs.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="sdi23.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="sdiandian.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="sdiccapital.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="sdicgdny.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -184202,7 +184084,6 @@ add name="senlianshop.com" type=FWD match-subdomain=yes comment="routeros-china-
 add name="senlinjimore.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="senmiaoliuxue.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="senmiaoschool.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="senorsen.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="senpian.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="senra.me" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="sense-hk.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -184759,7 +184640,6 @@ add name="shanghaivast.com" type=FWD match-subdomain=yes comment="routeros-china
 add name="shanghaivet.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="shanghaiwater.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="shanghaiweicon.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="shanghaixuejia.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="shanghaiyinyang.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="shanghaiyk.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="shanghaiyouxi.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -185474,7 +185354,6 @@ add name="shibeixuan.com" type=FWD match-subdomain=yes comment="routeros-china-l
 add name="shibor.org" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="shicai.biz" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="shicaidai.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="shicaizhanlan.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="shicehao.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="shichangbu.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="shicheng6.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -192013,6 +191892,7 @@ add name="tegongji.com" type=FWD match-subdomain=yes comment="routeros-china-lis
 add name="tegoushe.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="tegvzpvz.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="tehang.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
+add name="tehd2r.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="tehlin-bj.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="tehub.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="tehuituan.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -192413,7 +192293,6 @@ add name="terra-1-g.djicdn.com" type=FWD match-subdomain=yes comment="routeros-c
 add name="terra-2-g.djicdn.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="terra-cn.djiservice.org" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="terra-master.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="terrabbs.ink" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="terran.tech" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="terransforce.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="terratribes.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -195737,7 +195616,6 @@ add name="ukpass.org" type=FWD match-subdomain=yes comment="routeros-china-lists
 add name="ukpathway.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="ukqu.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="ukrainevisacenter.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="ukubang.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="ukui.org" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="ukusk12.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="ukvisacenterd.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -203659,7 +203537,6 @@ add name="xintiao100.com" type=FWD match-subdomain=yes comment="routeros-china-l
 add name="xintiaogroup.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="xintiaolv.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="xintiaoyouxi.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="xintongwang.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="xintuan.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="xintucdn.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="xintuosoft.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -204589,7 +204466,6 @@ add name="xn--z63a11k.com" type=FWD match-subdomain=yes comment="routeros-china-
 add name="xn--zfru1ggxt.fun" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="xn--zwtr2f7xebqvx24ax9a.xn--3ds443g" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="xn0.cc" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="xn121.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="xna8.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="xnara.org" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="xnb.me" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -204991,7 +204867,6 @@ add name="xuebaike.net" type=FWD match-subdomain=yes comment="routeros-china-lis
 add name="xuebangsoft.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="xuebasou.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="xuebawang.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="xuecaijie.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="xuecan.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="xueche.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="xuechebu.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -207156,7 +207031,6 @@ add name="yigood.net" type=FWD match-subdomain=yes comment="routeros-china-lists
 add name="yigoonet.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yigouu.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yiguanba.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="yiguanghuagong.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yiguo.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yihafo.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yihaikerry.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -207502,7 +207376,6 @@ add name="yinmakeji.com" type=FWD match-subdomain=yes comment="routeros-china-li
 add name="yinmaojx.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yinmishu.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yinning.vip" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="yinongtao.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yinpiao.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yinqiao.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yinqiaogroup.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -207521,6 +207394,7 @@ add name="yinuochina.com" type=FWD match-subdomain=yes comment="routeros-china-l
 add name="yinuoedu.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yinuofuli.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yinuotech.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
+add name="yinxhu.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yinxiang.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yinxiangart.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yinxianggame.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -207574,6 +207448,7 @@ add name="yiq.com" type=FWD match-subdomain=yes comment="routeros-china-lists:do
 add name="yiqi.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yiqi35.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yiqi4.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
+add name="yiqiaigc.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yiqianbao.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yiqianbao.net" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="yiqianlian.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -211128,6 +211003,7 @@ add name="zemismart.com" type=FWD match-subdomain=yes comment="routeros-china-li
 add name="zen-est.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="zencheer.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="zengenti.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
+add name="zengjt.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="zengjunpeng.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="zengjunyin.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="zenglong3d.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -212788,7 +212664,6 @@ add name="zhugeapi.net" type=FWD match-subdomain=yes comment="routeros-china-lis
 add name="zhugeculture.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="zhugefang.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="zhugeio.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
-add name="zhugejianzhi.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="zhugexuetang.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="zhuhai-holitel.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="zhuhaidutyfree.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
@@ -213787,6 +213662,7 @@ add name="zjxhxny.com" type=FWD match-subdomain=yes comment="routeros-china-list
 add name="zjxindongyang.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="zjxindu.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="zjxinghe.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
+add name="zjxingyun.xin" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="zjxinyun.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="zjxjrc.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
 add name="zjxlmb.com" type=FWD match-subdomain=yes comment="routeros-china-lists:domains"
